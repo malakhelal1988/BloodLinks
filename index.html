@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BloodLink - Blood Banks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <a href="#" class="brand">
+      <span class="drop-icon" aria-hidden="true"></span>
+      <span>BloodLink</span>
+    </a>
+
+    <nav aria-label="Main Navigation">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#governorates">Governorates</a></li>
+        <li><a href="#blood-banks" class="active">Blood Banks</a></li>
+        <li><a href="#hospitals">Hospitals</a></li>
+      </ul>
+    </nav>
+
+    <a href="#login" class="login-btn">Login</a>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container" id="blood-banks">
+    <section class="hero">
+      <h1 class="hero-title">
+        <span class="drop-icon" aria-hidden="true"></span>
+        <span>Blood Banks</span>
+      </h1>
+      <p>Find blood banks near you.</p>
+    </section>
+
+    <!-- Search Bar -->
+    <form class="search-box" action="#" method="get">
+      <input
+        type="text"
+        name="q"
+        placeholder="Search by bank name...."
+        aria-label="Search by bank name"
+      />
+      <button type="submit" class="search-btn">Search</button>
+    </form>
+
+    <!-- Cards -->
+    <section class="cards-grid">
+      <article class="bank-card">
+        <h3>Cairo Blood Bank</h3>
+        <p class="location">Cairo, Nasr City</p>
+        <a href="#cairo-blood-bank" class="details-btn">View Details</a>
+      </article>
+
+      <article class="bank-card">
+        <h3>Alexandria Blood Bank</h3>
+        <p class="location">Alexandria, Smouha</p>
+        <a href="#alexandria-blood-bank" class="details-btn">View Details</a>
+      </article>
+
+      <article class="bank-card">
+        <h3>Giza Blood Bank</h3>
+        <p class="location">Giza, Dokki</p>
+        <a href="#giza-blood-bank" class="details-btn">View Details</a>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
